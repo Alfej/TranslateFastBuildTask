@@ -1,0 +1,33 @@
+{
+ "manifestVersion": 1,
+ "id": "TranslateFastBuildTask",
+ "name": "Translate Fast Build Task",
+ "version": "1.0.0",
+ "publisher": "testAlfejExtensions",
+ "targets": [
+     {
+         "id": "Microsoft.VisualStudio.Services"
+     }
+ ],
+ "description": "Custom task to translate Power Bi report or Power Apps during build process.",
+ "categories": [
+     "Azure Pipelines"
+ ],
+ "files": [
+     {
+         "path": "TranslateFastBuildTask"
+     }
+ ],
+ "contributions": [
+     {
+         "id": "TranslateFastBuildTask",
+         "type": "ms.vss-distributed-task.task",
+         "targets": [
+             "ms.vss-distributed-task.tasks"
+         ],
+         "properties": {
+             "name": "TranslateFastBuildTask"
+         }
+     }
+ ]
+}

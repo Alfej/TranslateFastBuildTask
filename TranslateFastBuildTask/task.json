@@ -1,0 +1,58 @@
+{
+    "$schema": "https://raw.githubusercontent.com/Microsoft/azure-pipelines-task-lib/master/tasks.schema.json",
+    "id": "ffc96cfa-ba6d-4258-9ad6-3b8d19b6eb7a",
+    "name": "TranslateFastBuild",
+    "friendlyName": "Translate Fast Build",
+    "description": "A task to translate Power Bi report or Power Apps to required target language.",
+    "helpMarkDown": "",
+    "category": "Utility",
+    "author": "MAQ Software",
+    "version": {
+        "Major": 0,
+        "Minor": 1,
+        "Patch": 0
+    },
+    "instanceNameFormat": "Transating $(PowerBIFile)",
+    "inputs": [
+        {
+            "name": "PowerBIFile",
+            "type": "filePath",
+            "label": "Power BI Report/Power Apps File",
+            "required": true,
+            "helpMarkDown": "Select the Power BI report or Power Apps file to translate."
+        },
+        {
+            "name": "TargetLanguage",
+            "type": "string",
+            "label": "Target Language",
+            "required": true,
+            "helpMarkDown": "Enter the target language code (e.g., 'fr' for French, 'de' for German)."
+        },
+        {
+            "name": "WordDict",
+            "type": "filePath",
+            "label": "Word Dictionary File",
+            "required": false,
+            "helpMarkDown": "Select excel file of Word Dictionary to use for translation."
+        },
+        {
+            "name": "Email",
+            "type": "string",
+            "label": "Email Address",
+            "required": true,
+            "helpMarkDown": "Enter the registered Email Address at translateFast."
+        },
+        {
+            "name": "Password",
+            "type": "string",
+            "label": "Password",
+            "required": true,
+            "helpMarkDown": "Enter the registered Password at translateFast."
+        }
+    ],
+    "execution": {
+        "Node20_1": {
+            "target": "index.js"
+        }
+    }
+}
