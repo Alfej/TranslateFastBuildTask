@@ -81,8 +81,6 @@ export class PowerBIFileProcessor implements IFileProcessor {
                     }
                 }
             );
-            
-            console.log('Translation response:', response.data);
             if (response.data) {
                 return {
                     success: true,
