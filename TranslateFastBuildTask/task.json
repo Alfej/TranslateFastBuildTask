@@ -26,7 +26,7 @@
       "name": "TargetLanguage",
       "type": "pickList",
       "label": "Target Language",
-      "defaultValue": "Spanish",
+      "defaultValue": "Hindi",
       "required": true,
       "helpMarkDown": "Select the target language for translation",
       "options": {

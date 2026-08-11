@@ -13,6 +13,9 @@
  "categories": [
      "Azure Pipelines"
  ],
+ "icons": {
+     "default": "images/logo1.svg"
+ },
  "files": [
      {
          "path": "TranslateFastBuildTask"
