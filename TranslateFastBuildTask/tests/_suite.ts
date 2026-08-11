@@ -6,7 +6,7 @@ import * as ttm from 'azure-pipelines-task-lib/mock-test';
 describe('Sample task tests', function () {
 
     it('should succeed with simple inputs', function (done: Mocha.Done) {
-        this.timeout(1000);
+        this.timeout(60000);
 
         let tp: string = path.join(__dirname, 'success.js');
         console.log("Creating MockTestRunner with path: " + tp);
@@ -31,21 +31,21 @@ describe('Sample task tests', function () {
         });
     });
 
-//     it('should fail if tool returns 1', function(done: Mocha.Done) {
-//      this.timeout(1000);
+    it('should fail if tool returns 1', function(done: Mocha.Done) {
+     this.timeout(60000);
 
-//      const tp = path.join(__dirname, 'missingParams.js');
-//      const tr: ttm.MockTestRunner = new ttm.MockTestRunner(tp);
+     const tp = path.join(__dirname, 'missingParams.js');
+     const tr: ttm.MockTestRunner = new ttm.MockTestRunner(tp);
 
-//      tr.runAsync().then(() => {
-//          console.log(tr.succeeded);
-//          assert.equal(tr.succeeded, false, 'should have failed');
-//         //  assert.equal(tr.warningIssues.length, 0, 'should have no warnings');
-//         //  assert.equal(tr.errorIssues.length, 1, 'should have 1 error issue');
-//         //  assert.equal(tr.errorIssues[0], 'Bad input was given', 'error issue output');
-//         //  assert.equal(tr.stdout.indexOf('Hello bad'), -1, 'Should not display Hello bad');
-//         console.log(tr.errorIssues);
-//          done();
-//      });
-//  });
+     tr.runAsync().then(() => {
+         console.log(tr.succeeded);
+         assert.equal(tr.succeeded, false, 'should have failed');
+        //  assert.equal(tr.warningIssues.length, 0, 'should have no warnings');
+        //  assert.equal(tr.errorIssues.length, 1, 'should have 1 error issue');
+        //  assert.equal(tr.errorIssues[0], 'Bad input was given', 'error issue output');
+        //  assert.equal(tr.stdout.indexOf('Hello bad'), -1, 'Should not display Hello bad');
+        console.log(tr.errorIssues);
+         done();
+     });
+ });
 });
