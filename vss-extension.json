@@ -1,8 +1,8 @@
 {
  "manifestVersion": 1,
- "id": "TranslateFastBuildTask",
+ "id": "TranslateFastBuildTask1-1",
  "name": "Translate Fast Build Task",
- "version": "1.0.0",
+ "version": "3.0.5",
  "publisher": "testAlfejExtensions",
  "targets": [
      {
@@ -14,7 +14,7 @@
      "Azure Pipelines"
  ],
  "icons": {
-     "default": "images/logo1.svg"
+     "default": "TranslateFastBuildTask/images/logo1.svg"
  },
  "files": [
      {
